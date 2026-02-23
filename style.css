@@ -1,0 +1,116 @@
+body{
+    width: 100%;
+    height: 100vh;
+    background-color:firebrick;
+    justify-content: center;
+    align-items: center;
+}
+.cant1{
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    border-radius:20px ;
+    padding: 20px;
+}
+.cant1::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    box-shadow: 0 40px 0 black,
+    0 80px 0, 70px 40px 0,
+    70px 0 0, 70px 80px 0;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100px 100px;
+}
+.cant2{
+    width: 100px ;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    border-radius: 20px;
+    padding: 20px;
+}
+.cant2::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    box-shadow:35px 42px 0, 70px 80px 0;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100px 100px;
+}
+.cant3{
+    width: 100px ;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    border-radius: 20px;
+    padding: 20px;      
+    justify-content: center;
+    align-items: center;
+}
+.cant3::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100px 100px;
+}
+.cant4{
+    width: 100px ;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    border-radius: 20px;
+    padding: 20px;      
+}
+.cant4::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 80px 80px 0;
+    border-radius: 100px 100px;
+}
+
+.cant5{
+    width: 100px ;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    border-radius: 20px;
+    padding: 20px;   
+}
+.cant5::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 70px 80px 0, 70px 0 0, 0 80px 0;
+    border-radius: 100px 100px;
+}
+
+.cant6{
+    width: 100px ;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    border-radius: 20px;
+    padding: 20px;   
+}
+.cant6::after{
+    content: '';
+    display: flex;
+    width: 27px;
+    height: 27px;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 70px 80px 0, 70px 0 0, 0 80px 0, 35px 42px 0;
+    border-radius: 100px 100px;
+}
